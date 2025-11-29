@@ -1,11 +1,101 @@
 body {
     margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: #101214;
 }
 
 hr {
     margin: 0px;
     border: none;
-    height: 5px;
+    height: 7px;
     color: #101214; /* Eski IE */
     background-color: #101214; /* Modern Tarayıcılar */
+}
+
+header .title {
+    margin-bottom: 255vh;
+}
+
+header h1 {
+    font-weight: bold;
+    font-size: 2.4rem;
+    line-height: 1.7rem;
+}
+
+header h2 {
+    font-weight: normal;
+    font-size: 1.6rem;
+    line-height: 0px;
+}
+
+.logo img {
+    border-radius: 100%;
+}
+
+.spacer {
+    margin: 7vh auto 3vh auto;
+    width: 55%;
+    display: flex;
+}
+
+.container {
+    display: flex;
+}
+
+.container-left h3 {
+    font-size: 0.7rem;
+    font-weight: normal;
+    color: #73808D;
+    letter-spacing: 0.23rem;
+    line-height: 18px;
+}
+
+.container-left p {
+    margin-top: 0.4rem;
+    font-size: 1rem;
+    letter-spacing: 0rem;
+    line-height: 18px;
+}
+
+.container-left .left-box {
+    margin-bottom: 5vh;
+}
+
+.left-box.first {
+    margin-top: 11vh;
+}
+
+.container-left a {
+    color: #101214;
+}
+
+.container-left h4 {
+    margin-top: 0rem;
+    margin-bottom: 0.3rem;
+    font-size: 1.1rem;
+}
+
+.container-left h5 {
+    margin-top: 0.3rem;
+    margin-bottom: 0.3rem;
+    font-weight: normal;
+    font-size: 1.1rem;
+}
+
+.container-left span {
+    color: #73808D;
+}
+
+.project {
+    margin-bottom: 3vh;
+}
+
+.container-right {
+    margin-left: 7vw;
+    font-size: 1rem;
+}
+
+.container-right ul {
+    list-style-type: none;
 }
