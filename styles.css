@@ -1,0 +1,11 @@
+body {
+    margin: 0px;
+}
+
+hr {
+    margin: 0px;
+    border: none;
+    height: 5px;
+    color: #101214; /* Eski IE */
+    background-color: #101214; /* Modern Tarayıcılar */
+}
